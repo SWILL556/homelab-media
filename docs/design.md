@@ -1,6 +1,6 @@
 ﻿# Design decisions
 
-Status: approved 2026-12-08, all decisions verified in the build (2026-12-12).
+Status: approved 2026-11-20, all decisions verified in the build (2026-12-12).
 
 ## Requirements
 
