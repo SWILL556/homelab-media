@@ -1,0 +1,12 @@
+﻿# Secrets - never commit
+.env
+*.key
+*.torrent
+
+# App config folders (contain API keys and databases)
+gluetun/
+qbittorrent/
+prowlarr/
+radarr/
+sonarr/
+seerr/
